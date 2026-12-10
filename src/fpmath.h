@@ -39,6 +39,16 @@
 #endif
 #elif defined(__powerpc__) || defined(__POWERPC__)
 #include "powerpc_fpmath.h"
+#elif defined(__alpha__) || defined(__ALPHA__)
+#include "alpha_fpmath.h"
+#elif defined(__hppa__) || defined(__HPPA__)
+#include "hppa_fpmath.h"
+#elif defined(__m68k__) || defined(__M68K__) || defined(__mc68000__)
+#include "m68k_fpmath.h"
+#elif defined(__sh__) || defined(__SH4__)
+#include "sh4_fpmath.h"
+#elif defined(__sparc64__) || defined(__sparcv9__) || (defined(__sparc__) && defined(__arch64__))
+#include "sparc64_fpmath.h"
 #elif defined(__mips__)
 #include "mips_fpmath.h"
 #elif defined(__s390__)

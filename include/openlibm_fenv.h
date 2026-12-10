@@ -1,5 +1,15 @@
 #ifdef OPENLIBM_USE_HOST_FENV_H
 #include <fenv.h>
+#elif defined(__alpha__) || defined(__ALPHA__)
+#include "openlibm_fenv_alpha.h"
+#elif defined(__hppa__) || defined(__HPPA__)
+#include "openlibm_fenv_hppa.h"
+#elif defined(__m68k__) || defined(__M68K__) || defined(__mc68000__)
+#include "openlibm_fenv_m68k.h"
+#elif defined(__sh__) || defined(__SH4__)
+#include "openlibm_fenv_sh4.h"
+#elif defined(__sparc64__) || defined(__sparcv9__) || (defined(__sparc__) && defined(__arch64__))
+#include "openlibm_fenv_sparc64.h"
 #else /* !OPENLIBM_USE_HOST_FENV_H */
 
 #if defined(__aarch64__)
@@ -20,6 +30,16 @@
 #include <openlibm_fenv_riscv.h>
 #elif defined(__loongarch64)
 #include <openlibm_fenv_loongarch64.h>
+#elif defined(__alpha__) || defined(__ALPHA__)
+#include "openlibm_fenv_alpha.h"
+#elif defined(__hppa__) || defined(__HPPA__)
+#include "openlibm_fenv_hppa.h"
+#elif defined(__m68k__) || defined(__M68K__) || defined(__mc68000__)
+#include "openlibm_fenv_m68k.h"
+#elif defined(__sh__) || defined(__SH4__)
+#include "openlibm_fenv_sh4.h"
+#elif defined(__sparc64__) || defined(__sparcv9__) || (defined(__sparc__) && defined(__arch64__))
+#include "openlibm_fenv_sparc64.h"
 #else
 #error "Unsupported platform"
 #endif

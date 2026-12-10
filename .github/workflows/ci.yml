@@ -17,7 +17,7 @@ jobs:
           - ubuntu-latest
           - macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: make
       - run: make test
   windows:
@@ -34,7 +34,7 @@ jobs:
       run:
         shell: msys2 {0}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Set up the desired MSYS2 environment
         uses: msys2/setup-msys2@v2
         with:
@@ -45,7 +45,7 @@ jobs:
   code-coverage:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Setup LCOV
         uses: hrishikesh-kadam/setup-lcov@v1
       - name: Build and Run tests
